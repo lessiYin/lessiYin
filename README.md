@@ -1,0 +1,17 @@
+# Hi, I'm Wenti Yin 👋
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WKWI32kAAAAJ)
+
+I am a master's student at **Huazhong University of Science and Technology (HUST)** and currently an algorithm intern with **Baidu's ERNIE Pre-training Team**. I am seeking **2027 new-grad opportunities** in large language models (LLMs) and multimodal large language models (MLLMs).
+
+## 🔬 Research Interests
+
+- Multimodal Large Language Models
+- Video Understanding
+
+## 📰 News
+
+- **2026-08-21** — Released [AVIOT](https://github.com/ernie-research/AVIOT), which uses optimal transport for VideoLM token compression.
+- **2026-08-09** — Released [CEAVAD](https://github.com/lessiYin/CEAVAD) for training-free video anomaly detection. [[Paper](https://arxiv.org/abs/2608.09908)]
+- **2026-01-06** — Joined Baidu's ERNIE Pre-training Team as an Algorithm Intern.
+- **2025-11-08** — [DSANet](https://github.com/lessiYin/DSANet) was accepted to **AAAI 2026**. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/38191)]
