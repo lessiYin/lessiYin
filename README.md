@@ -11,7 +11,7 @@ I am a master's student at **Huazhong University of Science and Technology (HUST
 
 ## 📰 News
 
-- **2026-08-21** — Released [AVIOT](https://github.com/ernie-research/AVIOT), which uses optimal transport for VideoLM token compression.
+- **2026-08-21** — Released [AVIOT](https://github.com/ernie-research/AVIOT), which uses optimal transport for VideoLM token compression. [[Paper](https://arxiv.org/abs/2608.20473)]
 - **2026-08-09** — Released [CEAVAD](https://github.com/lessiYin/CEAVAD) for training-free video anomaly detection. [[Paper](https://arxiv.org/abs/2608.09908)]
 - **2026-01-06** — Joined Baidu's ERNIE Pre-training Team as an Algorithm Intern.
 - **2025-11-08** — [DSANet](https://github.com/lessiYin/DSANet) was accepted to **AAAI 2026**. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/38191)]
