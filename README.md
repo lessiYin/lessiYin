@@ -7,6 +7,7 @@ I am a master's student at **Huazhong University of Science and Technology (HUST
 ## 🔬 Research Interests
 
 - Multimodal Large Language Models
+- Large Language Models
 - Video Understanding
 
 ## 📰 News
